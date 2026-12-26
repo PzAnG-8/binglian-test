@@ -16,7 +16,7 @@
         { key: "exclusivity", label: "排他性" }
       ];
 
-      // 20道原创恋爱生活场景题（第二人称、扎心不刻薄、无危险行为美化、无医疗词）
+      // 50道原创恋爱生活场景题（第二人称、扎心不刻薄、无危险行为美化、无医疗词）
       // 每个选项均给对应维度加分，选项强度顺序错落排布
       const QUESTIONS = [
         {
@@ -218,6 +218,997 @@
             { text: "当场拉下脸直说“这根本不像你用心挑的”，不给彼此留虚伪的体面", scores: { action: 4, possess: 2 } },
             { text: "嘴上没拆穿，心里却暗暗较劲：下次要么加倍让他记住我，要么干脆冷他三天", scores: { possess: 3, action: 3, exclusivity: 1 } }
           ]
+        }
+      ,
+        {
+                "scene": "晚安顺序",
+                "text": "他今晚没说晚安就睡了，聊天停在你发的表情包上。你会？",
+                "options": [
+                        {
+                                "text": "盯着对话框等到困得睁不开眼",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "发一句“睡了吗”再等十分钟",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "自己先睡，明天再说",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "把他备注改成“大猪蹄子”消气",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "朋友圈点赞",
+                "text": "他给一个异性的自拍点了赞，还评论了“好看”。你会？",
+                "options": [
+                        {
+                                "text": "点进那女生主页看她是谁",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "半开玩笑问他“多好看”",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "正常点赞不算事",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "心里记一笔，今晚少回他两条",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "出差三天",
+                "text": "他要去外地出差三天，行程排得很满。你会？",
+                "options": [
+                        {
+                                "text": "提前把每天视频时间约好",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "让他到了就报平安",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "正好过几天自己的生活",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "脑补他出差艳遇的剧情",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "前任出现",
+                "text": "聚会上碰到他前任，两人客气打了个招呼。你会？",
+                "options": [
+                        {
+                                "text": "全程挽着他宣示主权",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "回家路上盘问细节",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "打个招呼很正常",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "表面大方，夜里越想越酸",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "游戏开黑",
+                "text": "他跟朋友开黑到凌晨，你的消息只回了个“嗯”。你会？",
+                "options": [
+                        {
+                                "text": "直接打语音过去",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "等他打完再算账",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "自己追剧睡觉",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "发朋友圈阴阳怪气",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "生日礼物",
+                "text": "他送你的生日礼物明显是临时买的，包装都没拆吊牌。你会？",
+                "options": [
+                        {
+                                "text": "当场拆穿让他补一份",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "收下但心里失落好几天",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "心意到了就行",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始怀疑他是不是不上心了",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "合照公开",
+                "text": "你想发合照官宣，他说“再等等吧”。你会？",
+                "options": [
+                        {
+                                "text": "追问到底等什么",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "嘴上答应心里别扭",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "尊重他的节奏",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "怀疑他是不是还有别人",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "深夜emo",
+                "text": "凌晨两点你emo了，他已经睡熟没回消息。你会？",
+                "options": [
+                        {
+                                "text": "连发十几条等他醒",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "自己哭完自己睡",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "听歌刷视频熬过去",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "觉得他根本不在乎你",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "异性借钱",
+                "text": "一个异性朋友找他借钱，他二话不说转了。你会？",
+                "options": [
+                        {
+                                "text": "问清关系和金额",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里不舒服但不说",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "朋友之间帮忙正常",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始查他们聊天记录的冲动",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "吵架冷战",
+                "text": "吵完架他一下午没说话，你先坐不住了。你会？",
+                "options": [
+                        {
+                                "text": "先发消息求和",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "等他先低头",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "各冷静一天再聊",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "把吵架内容复盘一百遍",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "定位共享",
+                "text": "他说没必要开定位共享，太没隐私了。你会？",
+                "options": [
+                        {
+                                "text": "坚持要开才安心",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "嘴上同意心里不安",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "不开就不开，信任为主",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "怀疑他有事瞒着你",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "夸别人好看",
+                "text": "看剧时他随口说女主真好看。你会？",
+                "options": [
+                        {
+                                "text": "立刻问“比我好看？”",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里小小吃醋一下",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "好看就是好看",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "记在心里下次翻旧账",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "忙到没空",
+                "text": "他这周项目忙，每天只聊五分钟。你会？",
+                "options": [
+                        {
+                                "text": "抱怨他冷落你",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "理解但偷偷委屈",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "忙你的，我也有事",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始想他是不是腻了",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "朋友评价",
+                "text": "你朋友说他配不上你，劝你再想想。你会？",
+                "options": [
+                        {
+                                "text": "立刻替他辩护",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里开始动摇",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "听听就好，自己判断",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "回去就跟他闹别扭",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "迟到半小时",
+                "text": "约会他迟到了半小时，说路上堵车。你会？",
+                "options": [
+                        {
+                                "text": "见面先质问去哪了",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "生气但等他哄",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "堵车正常，先点菜",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "怀疑他刚跟别人见面",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "手机密码",
+                "text": "你到现在都不知道他的手机密码。你会？",
+                "options": [
+                        {
+                                "text": "找机会让他告诉你",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里一直有个疙瘩",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "不知道也无所谓",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "趁他睡着想试一试的冲动",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "节日红包",
+                "text": "情人节他只发了个52块红包。你会？",
+                "options": [
+                        {
+                                "text": "直接问他什么意思",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "收下但截图跟闺蜜吐槽",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "心意比金额重要",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "觉得他越来越敷衍了",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "异地一周",
+                "text": "你要回老家一周，他送你到车站就走了。你会？",
+                "options": [
+                        {
+                                "text": "每天查岗视频",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "想他想到睡不着",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "好好陪家人",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "担心他这一周放飞自我",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "同事聚餐",
+                "text": "他部门聚餐到十一点，照片里有异性坐他旁边。你会？",
+                "options": [
+                        {
+                                "text": "放大照片看距离",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "等他回家盘问",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "聚餐而已别多想",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "一晚上刷他朋友圈",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "回消息变慢",
+                "text": "最近他回消息明显变慢，从秒回变成小时回。你会？",
+                "options": [
+                        {
+                                "text": "直接问是不是腻了",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "自己也故意慢回",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "可能最近忙",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "脑补他有了新欢",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "礼物送错",
+                "text": "他把你不吃的东西当礼物送你，还很得意。你会？",
+                "options": [
+                        {
+                                "text": "当场纠正让他记住",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "笑着收下心里失落",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "下次提醒他就行",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "觉得他根本不了解你",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "朋友圈屏蔽",
+                "text": "你发现他有条朋友圈你看不到，朋友却能看到。你会？",
+                "options": [
+                        {
+                                "text": "截图质问他",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里堵一整天",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "可能分组发工作内容",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始怀疑他有小号",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "吵架提分手",
+                "text": "吵架时他脱口而出“那就分手吧”。你会？",
+                "options": [
+                        {
+                                "text": "立刻哭着挽留",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "冷静说那就分",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "等气消了再谈",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "这句话记一辈子",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "异性送礼",
+                "text": "异性同事送他一份小礼物，他收下了。你会？",
+                "options": [
+                        {
+                                "text": "让他退回去",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "问清是什么关系",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "同事之间正常",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "心里酸到睡不着",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "计划被取消",
+                "text": "说好周末去玩，他临时说要加班。你会？",
+                "options": [
+                        {
+                                "text": "闹着让他请假陪你",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "失望但理解",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "改期再去",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "怀疑加班是借口",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "聊天敷衍",
+                "text": "你分享日常，他只回“哦”“嗯”“哈哈”。你会？",
+                "options": [
+                        {
+                                "text": "连发语音轰炸",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "慢慢也不分享了",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "他可能累了",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "觉得感情淡了",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "见家长推迟",
+                "text": "谈了半年他还没提见家长。你会？",
+                "options": [
+                        {
+                                "text": "直接问他打算",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里没底总试探",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "顺其自然",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "怀疑他没想长久",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "旧照片",
+                "text": "你在他相册里看到和前任的合照还没删。你会？",
+                "options": [
+                        {
+                                "text": "要求立刻删掉",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里膈应好几天",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "过去的事不计较",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始对比自己和前任",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "深夜电话",
+                "text": "半夜他手机响了，他去阳台接了五分钟。你会？",
+                "options": [
+                        {
+                                "text": "等他回来盘问是谁",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "装睡偷听",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "工作电话吧",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "一夜没睡好",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
+        },
+        {
+                "scene": "夸你闺蜜",
+                "text": "他随口夸你闺蜜“挺会打扮的”。你会？",
+                "options": [
+                        {
+                                "text": "当场吃醋翻脸",
+                                "scores": {
+                                        "delusion": 3,
+                                        "depend": 2
+                                }
+                        },
+                        {
+                                "text": "心里记一笔",
+                                "scores": {
+                                        "action": 3,
+                                        "possess": 2
+                                }
+                        },
+                        {
+                                "text": "夸一句而已",
+                                "scores": {
+                                        "depend": 1
+                                }
+                        },
+                        {
+                                "text": "开始跟闺蜜比较",
+                                "scores": {
+                                        "exclusivity": 3,
+                                        "possess": 2
+                                }
+                        }
+                ]
         }
       ];
 
